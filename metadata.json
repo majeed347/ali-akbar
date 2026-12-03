@@ -1,0 +1,6 @@
+{
+  "name": "HAJI ALI AKBAR enterprises — Mobile & Django Suite",
+  "description": "Offline-first Flutter mobile ledger and Django REST backend preserving exact Smart Ledger & Transcripts business logic, Admin RBAC, and encrypted storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
